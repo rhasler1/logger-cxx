@@ -9,6 +9,7 @@ project(logger
 option(LOGGER_DEBUGCONFIG "Enable logger debug configuration" OFF)
 
 add_library(logger INTERFACE)
+add_library(logger::logger ALIAS logger)
 
 target_compile_features(logger
     INTERFACE
